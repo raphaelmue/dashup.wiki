@@ -1,1 +1,0 @@
-Meet us every day at DHBW Karlsruhe!
